@@ -1,0 +1,8 @@
+StateAbbr,State,RenewableShare,FossilShare,CoalShare,GasShare,OilShare,HydroShare,OtherRenewableShare,DominantFuel,TransitionStatus
+NSW,New South Wales,36.8,63.2,59.6,2.8,0.8,4.0,32.8,Coal,Mixed transition
+VIC,Victoria,40.5,59.5,55.8,3.3,0.4,4.8,35.7,Coal,Mixed transition
+QLD,Queensland,28.6,71.3,57.3,12.4,1.6,2.0,26.6,Coal,Fossil-heavy
+WA,Western Australia,19.5,80.6,16.9,59.1,4.6,0.2,19.3,Natural gas,Fossil-heavy
+SA,South Australia,74.3,25.8,0.0,24.2,1.6,0.0,74.3,Other renewables,Renewable leader
+TAS,Tasmania,94.7,5.3,0.0,5.2,0.1,70.8,23.9,Hydro,Renewable leader
+NT,Northern Territory,7.5,92.5,0.0,83.0,9.5,0.0,7.5,Natural gas,Fossil-heavy

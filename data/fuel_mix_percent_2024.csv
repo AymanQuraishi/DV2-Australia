@@ -1,0 +1,43 @@
+StateAbbr,State,Fuel,SharePercent
+NSW,New South Wales,Coal,59.6
+NSW,New South Wales,Natural gas,2.8
+NSW,New South Wales,Oil,0.8
+NSW,New South Wales,Hydro,4.0
+NSW,New South Wales,Other renewables,32.8
+VIC,Victoria,Coal,55.8
+VIC,Victoria,Natural gas,3.3
+VIC,Victoria,Oil,0.4
+VIC,Victoria,Hydro,4.8
+VIC,Victoria,Other renewables,35.7
+QLD,Queensland,Coal,57.3
+QLD,Queensland,Natural gas,12.4
+QLD,Queensland,Oil,1.6
+QLD,Queensland,Hydro,2.0
+QLD,Queensland,Other renewables,26.6
+WA,Western Australia,Coal,16.9
+WA,Western Australia,Natural gas,59.1
+WA,Western Australia,Oil,4.6
+WA,Western Australia,Hydro,0.2
+WA,Western Australia,Other renewables,19.3
+SA,South Australia,Coal,0.0
+SA,South Australia,Natural gas,24.2
+SA,South Australia,Oil,1.6
+SA,South Australia,Hydro,0.0
+SA,South Australia,Other renewables,74.3
+TAS,Tasmania,Coal,0.0
+TAS,Tasmania,Natural gas,5.2
+TAS,Tasmania,Oil,0.1
+TAS,Tasmania,Hydro,70.8
+TAS,Tasmania,Other renewables,23.9
+NT,Northern Territory,Coal,0.0
+NT,Northern Territory,Natural gas,83.0
+NT,Northern Territory,Oil,9.5
+NT,Northern Territory,Hydro,0.0
+NT,Northern Territory,Other renewables,7.5
+AUS,Australia,Coal,45.0
+AUS,Australia,Natural gas,17.2
+AUS,Australia,Oil,1.7
+AUS,Australia,Hydro,5.0
+AUS,Australia,Solar,18.0
+AUS,Australia,Wind,12.0
+AUS,Australia,Other renewables,1.1

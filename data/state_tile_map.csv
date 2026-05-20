@@ -1,0 +1,8 @@
+StateAbbr,State,TileX,TileY,RenewableShare
+WA,Western Australia,1,1,19.5
+NT,Northern Territory,2,1,7.5
+QLD,Queensland,3,1,28.6
+SA,South Australia,2,2,74.3
+NSW,New South Wales,3,2,36.8
+VIC,Victoria,3,3,40.5
+TAS,Tasmania,3,4,94.7

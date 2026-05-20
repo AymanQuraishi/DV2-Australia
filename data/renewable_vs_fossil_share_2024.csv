@@ -1,0 +1,15 @@
+StateAbbr,State,Category,SharePercent
+NSW,New South Wales,Renewable,36.8
+NSW,New South Wales,Fossil fuel,63.2
+VIC,Victoria,Renewable,40.5
+VIC,Victoria,Fossil fuel,59.5
+QLD,Queensland,Renewable,28.6
+QLD,Queensland,Fossil fuel,71.3
+WA,Western Australia,Renewable,19.5
+WA,Western Australia,Fossil fuel,80.6
+SA,South Australia,Renewable,74.3
+SA,South Australia,Fossil fuel,25.8
+TAS,Tasmania,Renewable,94.7
+TAS,Tasmania,Fossil fuel,5.3
+NT,Northern Territory,Renewable,7.5
+NT,Northern Territory,Fossil fuel,92.5

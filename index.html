@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Powering Australia</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">FIT2179 Data Visualisation 2</p>
+    <h1>Powering Australia</h1>
+    <p class="subtitle">How Australia's electricity transition changes by state, fuel type, demand pressure and wholesale prices.</p>
+    <div class="cards">
+      <div><strong>283,920 GWh</strong><span>Total electricity generated in Australia in 2024</span></div>
+      <div><strong>36%</strong><span>Renewable share of national generation in 2024</span></div>
+      <div><strong>64%</strong><span>Fossil fuel share of national generation in 2024</span></div>
+      <div><strong>$88/MWh</strong><span>NEM average wholesale spot price in Q4 2024</span></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro panel">
+      <h2>Story focus</h2>
+      <p>Australia is not moving through the electricity transition at one single speed. Tasmania and South Australia already generate a very high share of electricity from renewable sources, while New South Wales, Victoria and Queensland still depend heavily on coal. Western Australia and the Northern Territory are shaped more strongly by gas. This page compares the geography, fuel mix and market pressure behind the transition.</p>
+      <p class="note"><strong>Fix added:</strong> the data for every visualisation is embedded directly in the JavaScript file, so the page now works even when opened by double-clicking <code>index.html</code>. Running with Live Server is still okay, but no longer required.</p>
+    </section>
+
+    <section>
+      <h2>1. Where are renewables strongest?</h2>
+      <p>The geographic map gives the spatial overview, while the tile map and ranking make the small states easier to compare.</p>
+      <div class="grid two"><div class="viz" id="geoMapRenewable"></div><div class="viz" id="tileMapRenewable"></div></div>
+      <div class="viz" id="renewableRank"></div>
+    </section>
+
+    <section>
+      <h2>2. What powers each state?</h2>
+      <p>Coal dominates in NSW, Victoria and Queensland. Gas dominates in WA and NT. Hydro dominates Tasmania, while South Australia is mostly powered by other renewables such as wind and solar.</p>
+      <div class="viz" id="stackedFuel"></div>
+      <div class="grid two"><div class="viz" id="fuelHeatmap"></div><div class="viz" id="dominantFuel"></div></div>
+    </section>
+
+    <section>
+      <h2>3. Renewable transition or fossil dependence?</h2>
+      <p>These charts simplify each state into renewable and fossil shares, then show how far each state is from the national renewable share of 36%.</p>
+      <div class="grid two"><div class="viz" id="renewableFossil"></div><div class="viz" id="differenceFromNational"></div></div>
+    </section>
+
+    <section>
+      <h2>4. What does Australia look like overall?</h2>
+      <p>The national view shows the broad split first, then the specific fuel categories behind the 2024 total.</p>
+      <div class="grid two"><div class="viz" id="nationalDonut"></div><div class="viz" id="nationalFuelBar"></div></div>
+    </section>
+
+    <section>
+      <h2>5. Is the national mix changing?</h2>
+      <p>Renewables have grown over the past few years, but fossil fuels remain the larger share. The line charts show the direction of change rather than pretending the transition is complete.</p>
+      <div class="grid two"><div class="viz" id="generationTrend"></div><div class="viz" id="shareTrend"></div></div>
+    </section>
+
+    <section>
+      <h2>6. What happened to wholesale prices and demand?</h2>
+      <p>The market view shows that the transition story is not only about fuel mix. Demand, outages, weather and regional market conditions also shape prices.</p>
+      <div class="grid two"><div class="viz" id="priceTrend"></div><div class="viz" id="q4Demand"></div></div>
+      <div class="grid two"><div class="viz" id="regionPriceBar"></div><div class="viz" id="priceScatter"></div></div>
+    </section>
+
+    <section class="conclusion panel">
+      <h2>Key findings</h2>
+      <ol>
+        <li>Tasmania and South Australia are the clearest renewable leaders in the 2024 state fuel mix.</li>
+        <li>NSW, Victoria and Queensland still rely heavily on coal, which keeps the transition uneven across the country.</li>
+        <li>WA and NT show a different fossil-fuel pattern because gas, not coal, is the major source.</li>
+        <li>Wholesale prices rose through 2024 and regional Q4 prices were much higher in NSW and Queensland than in Victoria and South Australia.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Data sources:</strong> DCCEEW Australian Energy Statistics Table O 2024 and fuel mix chart; AEMO Aggregated Price and Demand Data / Quarterly Energy Dynamics summaries; AER quarterly volume weighted spot price chart page.</p>
+    <p><strong>Author:</strong> Mohammed Ayman Uddin Quraishi. Created for FIT2179 Data Visualisation 2.</p>
+  </footer>
+  <script src="js/visualisations.js"></script>
+</body>
+</html>
